@@ -1,69 +1,111 @@
-# Welcome to your Lovable project
+# Welcome to the Dual Intelligence ICT Kano Project
 
-## Project info
+## Project Information
 
-**URL**: https://lovable.dev/projects/a3fcfdff-799b-4f2e-b710-09284f03457b
+**Developed By:** Dual Intelligence ICT Kano
 
-## How can I edit this code?
+This application is a modern web platform built to provide reliable, scalable, and user-friendly digital services.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+# User Agreement
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/a3fcfdff-799b-4f2e-b710-09284f03457b) and start prompting.
+By accessing, using, or interacting with this application, you agree to the following terms and conditions:
 
-Changes made via Lovable will be committed automatically to this repo.
+### 1. Acceptance of Terms
 
-**Use your preferred IDE**
+By using this platform, you acknowledge that you have read, understood, and agreed to comply with this User Agreement.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 2. Authorized Use
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Users must use this application only for lawful purposes and in accordance with applicable laws and regulations.
 
-Follow these steps:
+### 3. User Responsibilities
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Users are responsible for:
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+* Maintaining the confidentiality of their account credentials.
+* Providing accurate information when required.
+* Refraining from unauthorized access, misuse, or disruption of platform services.
 
-# Step 3: Install the necessary dependencies.
-npm i
+### 4. Privacy
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Personal information collected through this platform will be handled in accordance with applicable privacy and data protection regulations.
+
+### 5. Intellectual Property
+
+All content, software, designs, logos, source code, and materials contained within this project are the property of Dual Intelligence ICT Kano unless otherwise stated.
+
+### 6. Limitation of Liability
+
+Dual Intelligence ICT Kano shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use of this application.
+
+### 7. Modifications
+
+Dual Intelligence ICT Kano reserves the right to modify, update, or discontinue any part of the platform at any time without prior notice.
+
+### 8. Termination
+
+Access may be suspended or terminated if users violate these terms or engage in activities that compromise platform security or integrity.
+
+### 9. Governing Law
+
+This agreement shall be governed by applicable laws and regulations within the jurisdiction where the service operates.
+
+---
+
+# Development Setup
+
+## Prerequisites
+
+* Node.js (Latest LTS Version Recommended)
+* npm Package Manager
+
+## Installation
+
+```bash
+# Clone the repository
+git clone <YOUR_REPOSITORY_URL>
+
+# Navigate to the project folder
+cd <PROJECT_NAME>
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Technology Stack
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+This project is built using:
 
-**Use GitHub Codespaces**
+* Vite
+* TypeScript
+* React
+* shadcn/ui
+* Tailwind CSS
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+# Deployment
 
-This project is built with .
+Deploy using your preferred hosting provider such as:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+* Netlify
+* Vercel
+* AWS
+* DigitalOcean
+* Azure
 
-## How can I deploy this project?
+Follow the deployment instructions provided by your hosting platform.
 
-Simply open [Lovable](https://lovable.dev/projects/a3fcfdff-799b-4f2e-b710-09284f03457b) and click on Share -> Publish.
+---
 
-## I want to use a custom domain - is that possible?
+# Ownership Notice
 
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.lovable.dev/tips-tricks/custom-domain/)
+© 2026 Dual Intelligence ICT Kano. All Rights Reserved.
+
+Unauthorized copying, modification, distribution, or reproduction of any part of this project without written permission from Dual Intelligence ICT Kano is prohibited.
+
